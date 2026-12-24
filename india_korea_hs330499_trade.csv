@@ -1,0 +1,5 @@
+year,reporter,partner,trade_flow,hs_code,trade_value_usd_thousands,quantity_kg,source,source_url,notes
+2022,India,"Korea, Rep.",Import,330499,30966.4,1521380,WITS / UN Comtrade,https://wits.worldbank.org/trade/comtrade/en/country/IND/year/2022/tradeflow/Imports/partner/ALL/product/330499,India-reported imports from Korea.
+2023,India,"Korea, Rep.",Import,330499,37650.47,1622670,WITS / UN Comtrade,https://wits.worldbank.org/trade/comtrade/en/country/IND/year/2023/tradeflow/Imports/partner/ALL/product/330499,India-reported imports from Korea.
+2024,"Korea, Rep.",India,Export,330499,59300.63,2384900,WITS / UN Comtrade,https://wits.worldbank.org/trade/comtrade/en/country/All/year/2024/tradeflow/Exports/partner/IND/product/330499,Korea-reported exports to India; reporter direction differs from other years.
+2025,India,"Korea, Rep.",Import,330499,79082.13,2922240,WITS / UN Comtrade,https://wits.worldbank.org/trade/comtrade/en/country/IND/year/2025/tradeflow/Imports/partner/ALL/product/330499,India-reported imports from Korea.

@@ -1,0 +1,1 @@
+pandas>=2.0\nnumpy>=1.24\nplotly>=5.18\nstreamlit>=1.32\npytest>=7.0\nmatplotlib>=3.7\n
