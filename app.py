@@ -6,7 +6,7 @@ import streamlit as st
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
-from src.analysis import load_trade_data, load_korea_exports
+from analysis import load_trade_data, load_korea_exports
 
 st.set_page_config(page_title="Korea–India Brand Intelligence Lab", page_icon="✦", layout="wide")
 st.markdown("""
