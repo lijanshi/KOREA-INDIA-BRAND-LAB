@@ -11,18 +11,28 @@ from analysis import load_trade_data, load_korea_exports
 st.set_page_config(page_title="Korea–India Brand Intelligence Lab", page_icon="✦", layout="wide")
 st.markdown("""
 <style>
-[data-testid="stAppViewContainer"] {
-    background-color: #10131c;
-    color: #f5f5f5;
-}
-[data-testid="stSidebar"] {
-    background-color: #171c29;
-}
-[data-testid="stSidebar"] * {
+.stApp {
+    background: #10131c !important;
     color: #f5f5f5 !important;
 }
+
+[data-testid="stSidebar"],
+[data-testid="stSidebar"] > div,
+[data-testid="stSidebarContent"] {
+    background-color: #171c29 !important;
+    color: #ffffff !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: #ffffff !important;
+}
+
 [data-testid="stHeader"] {
-    background-color: #10131c;
+    background-color: #10131c !important;
+}
+
+[data-testid="stAppViewContainer"] {
+    background-color: #10131c !important;
 }
 </style>
 """, unsafe_allow_html=True)
