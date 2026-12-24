@@ -90,7 +90,7 @@ elif page == "Trade intelligence":
 elif page == "Brand landscape":
     st.title("Brand landscape")
     st.write("Candidate Korean beauty brands for the sample. Market presence is not assumed and must be verified.")
-    brands = pd.read_csv(ROOT/"data/raw/brand_candidates.csv")
+    brands = pd.read_csv(ROOT / "brand_candidates.csv")
     st.dataframe(brands, use_container_width=True, hide_index=True)
     presence = pd.read_csv(ROOT/"data/raw/brand_market_presence.csv")
     if presence.empty:
@@ -101,14 +101,13 @@ elif page == "Brand landscape":
 elif page == "Data explorer":
     st.title("Data explorer")
     files = {
-        "Bilateral trade":ROOT/"data/processed/india_korea_hs330499_trade.csv",
-        "South Korea exports":ROOT/"data/processed/south_korea_cosmetics_exports.csv",
-        "Brand candidates":ROOT/"data/raw/brand_candidates.csv",
-        "Product prices":ROOT/"data/raw/product_price_observations.csv",
-        "Digital campaigns":ROOT/"data/raw/digital_campaign_observations.csv",
-        "Consumer reviews":ROOT/"data/raw/consumer_review_sample.csv",
-        "Source register":ROOT/"data/raw/source_register.csv"
-    }
+    "Bilateral trade": ROOT / "india_korea_hs330499_trade.csv",
+    "Brand candidates": ROOT / "brand_candidates.csv",
+    "Product prices": ROOT / "product_price_observations.csv",
+    "Digital campaigns": ROOT / "digital_campaign_observations.csv",
+    "Consumer reviews": ROOT / "consumer_review_sample.csv",
+    "Source register": ROOT / "source_register.csv",
+}
     choice = st.selectbox("Select a dataset", list(files))
     df = pd.read_csv(files[choice])
     st.caption(f"{len(df)} rows · {len(df.columns)} columns")
