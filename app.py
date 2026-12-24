@@ -92,7 +92,7 @@ elif page == "Brand landscape":
     st.write("Candidate Korean beauty brands for the sample. Market presence is not assumed and must be verified.")
     brands = pd.read_csv(ROOT / "brand_candidates.csv")
     st.dataframe(brands, use_container_width=True, hide_index=True)
-    presence = pd.read_csv(ROOT/"data/raw/brand_market_presence.csv")
+    presence = pd.read_csv(ROOT / "brand_market_presence.csv")
     if presence.empty:
         st.info("No verified brand-market observations have been entered. Add documented evidence to data/raw/brand_market_presence.csv.")
     else:
